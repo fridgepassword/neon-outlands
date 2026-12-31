@@ -47,9 +47,14 @@ It's one HTML file. You can also download `index.html` and open it in any modern
 | Horn | `H` |
 | Weather / time of day | `B` / `L` |
 | Settings / sound on and off | `O` / `N` |
+| Ray tracing on and off | `Y` |
+| Show frames per second | `F` |
 | Suspension panel | `T` |
 | Pause | `P` |
 
 A gamepad works too. On a touch screen you get buttons for steering, gas, brake, drift and boost.
 
 Your progress is saved in your browser. If your device is too slow, the game lowers the graphics by itself.
+
+## Ray tracing
+For strong graphics cards there is a ray tracing switch in the settings, off by default. Car paint, windows and wet slopes then mirror the real street, and neon signs cast soft shadows. It costs about a quarter of the frames per second, and it turns itself off if the game gets too slow. Phones do not show it.
