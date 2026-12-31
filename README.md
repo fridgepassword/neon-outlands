@@ -1,10 +1,14 @@
 # Neon Outlands
 
+## [▶ PLAY NEON OUTLANDS NOW](https://fridgepassword.github.io/neon-outlands/)
+
+**https://fridgepassword.github.io/neon-outlands/** runs in your browser. There's nothing to install.
+
 ![A sports car on a wet neon street at night](screenshot.jpg)
 
 An open-world driving game that runs in your browser. The world outside the megacities burned in a nuclear war. Inside, the neon never went out. You are a Runner, one of the few who drive between them.
 
-It's one HTML file. Download `index.html` and open it in a modern browser (it needs WebGL2). There are no image, 3D model or sound files: every car, building, tree and sound is made in code, without a game engine. Only the lettering font loads from the web.
+It's one HTML file. You can also download `index.html` and open it in any modern browser with WebGL2. There are no image, 3D model or sound files: every car, building, tree and sound is made in code, without a game engine. Only the lettering font loads from the web.
 
 ## The world
 - A new random world for every seed, or type a word to get a world of your own
